@@ -1,0 +1,29 @@
+<div class="container mt-4">
+    <hr>
+    <h2 class="mb-4">Attendance List</h2>
+    <div *ngIf="isLoading" class="loader">
+      <p>Loading...</p>
+    </div>
+    <div *ngIf="!isLoading">
+      
+    <table class="table table-striped table-bordered">
+      <thead>
+        <tr>
+          <th>Employee Id</th>
+          <th>Project Id</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let attendance of attendances">
+          <td>{{ attendance.employeeId }}</td>
+          <td>{{ attendance.projectId }}</td>
+          <td>{{ attendance.date }}</td>
+          <td>{{ attendance.status }}</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>  
+  </div>
+  

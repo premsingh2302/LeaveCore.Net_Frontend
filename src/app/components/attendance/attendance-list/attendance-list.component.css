@@ -1,0 +1,23 @@
+.loader {
+    text-align: center;
+    margin: 50px 0;
+    font-size: 20px;
+    color: #007bff; /* Bootstrap primary color */
+  }
+   
+  /* Optionally, add a spinner or other animation */
+  .loader::before {
+    content: "";
+    display: block;
+    margin: 0 auto 10px;
+    width: 40px;
+    height: 40px;
+    border: 5px solid #007bff; /* Border color */
+    border-radius: 50%;
+    border-top-color: transparent; /* Transparent top to create a spinner effect */
+    animation: spin 1s linear infinite;
+  }
+   
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }

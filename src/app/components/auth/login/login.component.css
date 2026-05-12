@@ -1,0 +1,40 @@
+/* Full viewport background with background image */
+.login-background {
+    background-image: url('https://th.bing.com/th/id/OIP.Y1FstaspXDnGyDKZ5mgsPQHaEK?rs=1&pid=ImgDetMain'); /* Replace with your background image URL */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Matte finish effect for the card */
+  .card {
+    background: rgba(0, 0, 0, 0.8); /* Dark transparent background for a matte finish */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Light border for a subtle effect */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Matte shadow effect */
+  }
+  
+  /* Button styling */
+  .btn-light {
+    background-color: #f8f9fa;
+    border-color: #ced4da;
+    color: #343a40;
+  }
+  
+  .btn-light:hover {
+    background-color: #e2e6ea;
+    border-color: #dae0e5;
+  }
+  
+  /* Link color */
+  .text-light {
+    color: #f8f9fa !important;
+  }
+  
+  .text-light:hover {
+    color: #e2e6ea !important;
+  }
+  

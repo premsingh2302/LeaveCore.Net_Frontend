@@ -1,0 +1,26 @@
+<div class="login-background">
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card shadow-lg p-4 mb-5 bg-$indigo-500 text-light rounded" style="max-width: 400px; width: 100%;">
+        <h1 class="text-center mb-4">Login</h1>
+        <form class="form-group" [formGroup]="loginForm" (ngSubmit)="login()">
+          <div class="mb-3">
+            <input type="email" id="email" class="form-control" formControlName="email" placeholder="Enter your email" required />
+            <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched" class="text-danger mt-1">
+              Valid email is required.
+            </div>
+          </div>
+          <div class="mb-3">
+            <input type="password" id="password" class="form-control" formControlName="password" placeholder="Enter your password" required />
+            <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="text-danger mt-1">
+              Password is required.
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+        <div class="text-center mt-3">
+          <span>Don't have an account? <a routerLink="/register" class="text-light">Register</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  

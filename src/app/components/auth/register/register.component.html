@@ -1,0 +1,54 @@
+<div class="register-background">
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card shadow-lg p-4 mb-5 bg-$indigo-500 text-light rounded" style="max-width: 500px; width: 100%;">
+        <h1 class="text-center mb-4">Register</h1>
+        <form class="form-group" [formGroup]="registerForm" (ngSubmit)="register()">
+          <div class="mb-3">
+            <input id="name" formControlName="name" type="text" class="form-control" placeholder="Enter your name" />
+            <div *ngIf="registerForm.get('name')?.invalid && registerForm.get('name')?.touched" class="text-danger mt-1">
+              Name is required.
+            </div>
+          </div>
+          
+          <div class="mb-3">
+            <input id="email" formControlName="email" type="email" class="form-control" placeholder="Enter your email" />
+            <div *ngIf="registerForm.get('email')?.invalid && registerForm.get('email')?.touched" class="text-danger mt-1">
+              Valid email is required.
+            </div>
+          </div>
+          
+          <div class="mb-3">
+            <input id="password" formControlName="password" type="password" class="form-control" placeholder="Enter your password" />
+            <div *ngIf="registerForm.get('password')?.invalid && registerForm.get('password')?.touched" class="text-danger mt-1">
+              Password is required.
+            </div>
+          </div>
+          
+          <div class="mb-3">
+            <input id="phoneNumber" formControlName="phoneNumber" type="text" class="form-control" placeholder="Enter your phone number" />
+            <div *ngIf="registerForm.get('phoneNumber')?.invalid && registerForm.get('phoneNumber')?.touched" class="text-danger mt-1">
+              Phone Number is required.
+            </div>
+          </div>
+          
+          <div class="mb-3">
+            <select id="role" formControlName="role" class="form-select">
+              <option value="" disabled selected>Select your role</option>
+              <option value="Admin">Admin</option>
+              <option value="Manager">Manager</option>
+              <option value="Employee">Employee</option>
+            </select>
+            <div *ngIf="registerForm.get('role')?.invalid && registerForm.get('role')?.touched" class="text-danger mt-1">
+              Role is required.
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-light w-100" [disabled]="registerForm.invalid">Register</button>
+        </form>
+        <div class="text-center mt-3">
+            <span>Already have an account? <a routerLink="/login" class="text-light">Sign In</a></span>
+          </div>
+      </div>
+    </div>
+  </div>
+  

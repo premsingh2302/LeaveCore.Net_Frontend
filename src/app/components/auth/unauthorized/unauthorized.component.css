@@ -1,0 +1,11 @@
+h3{
+    color: red;
+    position: absolute;
+    top: 50%;
+    left: 40%;
+}
+div{
+    height: 80vh;
+    width: 100vw;
+    text-align: center;
+}
